@@ -1,0 +1,22 @@
+
+# Python virtual environment
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# YOLO model weights
+*.pt
+
+# Generated output files
+outputs/
+runs/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
